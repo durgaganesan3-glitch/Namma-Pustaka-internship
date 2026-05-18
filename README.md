@@ -1,4 +1,4 @@
-# Manoj Library Management App
+# Namma Pustaka 
 
 A modern Android application for managing library books and student records using Jetpack Compose, Room database, and ML Kit for QR/barcode scanning.
 
